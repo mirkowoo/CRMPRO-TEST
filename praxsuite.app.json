@@ -1,0 +1,27 @@
+{
+  "tables": [
+    { "key": "LEADS", "label": "Leads" },
+    { "key": "CONTACTS", "label": "Contacts" },
+    { "key": "ACCOUNTS", "label": "Accounts" },
+    { "key": "OPPORTUNITIES", "label": "Opportunities" },
+    { "key": "ACTIVITIES", "label": "Activities" },
+    { "key": "PRODUCTS", "label": "Products" },
+    { "key": "QUOTES", "label": "Quotes" },
+    { "key": "QUOTE_LINE_ITEMS", "label": "Quote line items" },
+    { "key": "SEQUENCES", "label": "Sequences" },
+    { "key": "SEQUENCE_STEPS", "label": "Sequence steps" },
+    { "key": "FORECASTS", "label": "Forecasts" }
+  ],
+  "automations": [
+    { "key": "NEW_LEAD", "label": "New lead" },
+    { "key": "LEAD_STATUS", "label": "Lead status change" },
+    { "key": "OPP_STAGE", "label": "Opportunity stage change" },
+    { "key": "PIPELINE_DIGEST", "label": "Pipeline digest" }
+  ],
+  "webhooks": [
+    { "key": "NEW_LEAD", "label": "New lead" },
+    { "key": "LEAD_STATUS", "label": "Lead status change" },
+    { "key": "OPP_STAGE", "label": "Opportunity stage change" },
+    { "key": "PIPELINE_DIGEST", "label": "Pipeline digest" }
+  ]
+}
